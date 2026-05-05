@@ -1,2 +1,2 @@
-# Sateliteimage
+# timelapse
 trial for GEE
